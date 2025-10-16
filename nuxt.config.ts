@@ -55,6 +55,12 @@ export default defineNuxtConfig({
 		},
 	},
 
+	runtimeConfig: {
+		public: {
+			umamiId: process.env.NUXT_UMAMI_ID,
+		},
+	},
+
 	i18n: {
 		strategy: 'no_prefix',
 		detectBrowserLanguage: {
