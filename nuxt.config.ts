@@ -51,13 +51,7 @@ export default defineNuxtConfig({
 				{ rel: 'apple-touch-icon', sizes: '180x180', href: '/pwa/apple-touch-icon.png' },
 				{ rel: 'manifest', href: '/pwa/site.webmanifest' },
 			],
-			meta: [
-				{ name: 'apple-mobile-web-app-title', content: 'OptiSVG' },
-				{
-					name: 'description',
-					content: 'Optimize any SVG in two steps. Free, lossless, and effortless',
-				},
-			],
+			meta: [{ name: 'apple-mobile-web-app-title', content: 'OptiSVG' }],
 		},
 	},
 

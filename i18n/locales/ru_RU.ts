@@ -26,6 +26,6 @@ export default {
 		transformPrecision: 'Точность преобразования',
 	},
 	nuxtSiteConfig: {
-		description: 'Описание моего сайта',
+		description: 'Оптимизируйте любой SVG за пару этапов. Бесплатно, без потерь и усилий',
 	},
 }
